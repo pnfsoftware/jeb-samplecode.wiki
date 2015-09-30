@@ -1,1 +1,47 @@
-Welcome to the jeb2-samplecode wiki!
+**This wiki page references all resources related to the development of JEB2 extensions (clients and plugins).**
+
+Link: [Java documentation for JEB2 Application Programming Interfaces](https://www.pnfsoftware.com/jeb2/apidoc)
+
+A zip archive of the API doc can also be found in your JEB2 software package (doc/apidoc.zip)
+
+> WARNING: the JEB2 back-end APIs have not been finalized yet. This code repository is for customers willing to experiment with the current early release of the API.
+
+## Writing clients
+
+Start with the [JEB2 Clients introduction guide](https://docs.google.com/document/d/1WB49DUmVlKX1qt9O3XyI3UZcXE4y_rTflbUqnAnKjWM/pub).
+
+Skeleton for an automation/headless client: [AutoClient class](https://github.com/pnfsoftware/jeb2-samplecode/blob/master/src/com/pnf/jebauto/AutoClient.java)
+
+## Writing back-end plugins
+
+### Parsers
+
+Tutorial:
+- Part 1: *To be published*
+- Part 2: *To be published*
+- Part 3: *To be published*
+
+Other technical documents:
+- [JEB2 Parsers / Delegation](https://docs.google.com/document/d/1f9-gXVNhRixKUr02YzB4dttVJIqZefsms-EOVmazLjU/pub)
+- [JEB2 Parsers / MVC](https://docs.google.com/document/d/1PFCD1GgFrRgs-XqCGUyLcrGVenCPq8Ab7DPBaJodXeM/pub)
+- [JEB2 Parsers / Positions](https://docs.google.com/document/d/19WDsGf2NbJmKLYC6iE7MT5P9nUJvAOLdGhPsuMeM104/pub)
+
+### Engines Plugins
+
+Skeleton for an engines plugin: [SamplesEnginesPlugin class](https://github.com/pnfsoftware/jeb2-samplecode/blob/master/src/com/pnf/plugintest/SampleEnginesPlugin.java)
+
+*Documents to be published*
+
+## Writing front-end extensions
+
+### UI Plugins
+
+*Documents to be published*
+
+## Architecture diagrams
+
+[Slides](https://docs.google.com/presentation/d/1kU_ko8e8WlUH4dkXZguJ0Ke2ZfwUZV4JV01D7cChgIc/pub)
+
+## Other resources
+
+Please refer to our [website](https://www.pnfsoftware.com/resources).
