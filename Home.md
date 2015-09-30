@@ -1,6 +1,6 @@
 **This wiki page references all resources related to the development of JEB2 extensions (clients and plugins).**
 
-Link: [Java documentation for JEB2 Application Programming Interfaces](https://www.pnfsoftware.com/jeb2/apidoc)
+Online javadoc: [Java documentation for JEB2 Application Programming Interfaces](https://www.pnfsoftware.com/jeb2/apidoc)
 
 A zip archive of the API doc can also be found in your JEB2 software package (doc/apidoc.zip)
 
