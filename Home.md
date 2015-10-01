@@ -16,10 +16,16 @@ Skeleton for an automation/headless client: [AutoClient class](https://github.co
 
 ### Parsers
 
-Tutorial:
-- Part 1: *To be published*
+JEB2 Parser Development Tutorial:
+- Part 1: [Getting Started with Parsers](https://docs.google.com/document/d/1nQ7_KIzWhvvHhshgvPL0OqkVdr5S2Znizm3Ufxxm4w4/pub)
 - Part 2: *To be published*
 - Part 3: *To be published*
+- Part 4: *To be published*
+- Part 5: *To be published*
+- Part 6: *To be published*
+- Part 7: *To be published*
+- Part 8: *To be published*
+- Part 9: *To be published*
 
 Other technical documents:
 - [JEB2 Parsers / Delegation](https://docs.google.com/document/d/1f9-gXVNhRixKUr02YzB4dttVJIqZefsms-EOVmazLjU/pub)
