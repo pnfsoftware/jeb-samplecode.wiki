@@ -19,7 +19,7 @@ Skeleton for an automation/headless client: [AutoClient class](https://github.co
 JEB2 Parser Development Tutorial:
 - Part 1: [Getting Started with Parsers](https://docs.google.com/document/d/1nQ7_KIzWhvvHhshgvPL0OqkVdr5S2Znizm3Ufxxm4w4/pub)
 - Part 2: [Creating a Simple Parser](https://docs.google.com/document/d/12rwLKfT7fFRcfV3W0SzlgxabIVLd07W0vad9y8hYpq4/pub)
-- Part 3: Documents and Delegation (*To be published*)
+- Part 3: [Documents and Delegation](https://docs.google.com/document/d/1jCX4f0j6p7byiJRpFx_9OB-XeBFoeaiJUl-veTrmbGc/pub)
 - Part 4: Tables and Trees (*To be published*)
 - Part 5: Development Tips (*To be published*)
 - Part 6: Releasing a Plugin (*To be published*)
