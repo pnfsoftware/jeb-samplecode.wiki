@@ -1,1 +1,1 @@
-[JEB (c) PNF Software, Inc.](https://www.pnfsoftware.com)
+[JEB &copy; PNF Software, Inc.](https://www.pnfsoftware.com)
