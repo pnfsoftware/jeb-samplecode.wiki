@@ -4,13 +4,7 @@ Online javadoc: [Java documentation for JEB2 Application Programming Interfaces]
 
 A zip archive of the API doc can also be found in your JEB2 software package (doc/apidoc.zip)
 
-> WARNING: the JEB2 back-end APIs have not been finalized yet. This code repository is for customers willing to experiment with the current early release of the API.
-
-## Writing clients
-
-Start with the [JEB2 Clients introduction guide](https://docs.google.com/document/d/1WB49DUmVlKX1qt9O3XyI3UZcXE4y_rTflbUqnAnKjWM/pub).
-
-Skeleton for an automation/headless client: [AutoClient class](https://github.com/pnfsoftware/jeb2-samplecode/blob/master/src/com/pnf/jebauto/AutoClient.java)
+> WARNING: the JEB2 back-end APIs have not all been finalized yet. This code repository is for customers willing to experiment with the current early release of the API.
 
 ## Writing back-end plugins
 
@@ -43,6 +37,12 @@ Skeleton for an engines plugin: [SamplesEnginesPlugin class](https://github.com/
 ### UI Plugins
 
 *Documents to be published*
+
+## Writing clients
+
+Start with the [JEB2 Clients introduction guide](https://docs.google.com/document/d/1WB49DUmVlKX1qt9O3XyI3UZcXE4y_rTflbUqnAnKjWM/pub).
+
+Skeleton for an automation/headless client: [AutoClient class](https://github.com/pnfsoftware/jeb2-samplecode/blob/master/src/com/pnf/jebauto/AutoClient.java)
 
 ## Architecture diagrams
 
