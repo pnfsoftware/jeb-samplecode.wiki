@@ -17,9 +17,8 @@ JEB2 Parser Development Tutorial:
 - Part 4: [Tables and Trees](https://docs.google.com/document/d/1gz4j1AsVVVxqwtDwQ8yUs9Hj1u_aejXDGwDnOiM_Jww/pub)
 - Part 5: [Development Tips](https://docs.google.com/document/d/1QxUqDTA-xP1D88qrku9lGXg2MHmXCk33afiljVJgYo4/pub)
 - Part 6: [Releasing a Plugin](https://docs.google.com/document/d/16Xnn8NX8iHurvrWfO1nRw8gnvhuOAY51a57_jQXRGmQ/pub)
-- Part 7: *To be published*
-- Part 8: *To be published*
-- Part 9: *To be published*
+- Part 7: [Interactivity](https://docs.google.com/document/d/1mmuefqWDksRuopB8PhP1eFUZiNVhp5weoB1WDDfT4CA/pub)
+- Part 8: [Interactivity, Part 2]()
 
 Other technical documents:
 - [JEB2 Parsers / Delegation](https://docs.google.com/document/d/1f9-gXVNhRixKUr02YzB4dttVJIqZefsms-EOVmazLjU/pub)
