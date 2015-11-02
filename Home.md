@@ -19,6 +19,7 @@ JEB2 Parser Development Tutorial:
 - Part 6: [Releasing a Plugin](https://docs.google.com/document/d/16Xnn8NX8iHurvrWfO1nRw8gnvhuOAY51a57_jQXRGmQ/pub)
 - Part 7: [Interactivity](https://docs.google.com/document/d/1mmuefqWDksRuopB8PhP1eFUZiNVhp5weoB1WDDfT4CA/pub)
 - Part 8: [Interactivity, Part 2](https://docs.google.com/document/d/1SX2eIZV0XLcwWKY66OaQbj-q03tOdNzWXCQ3beoiBqY/pub)
+- Part 9: _Persistence (To be published)_
 
 Other technical documents:
 - [JEB2 Parsers / Delegation](https://docs.google.com/document/d/1f9-gXVNhRixKUr02YzB4dttVJIqZefsms-EOVmazLjU/pub)
