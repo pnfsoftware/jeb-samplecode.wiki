@@ -34,9 +34,11 @@ Skeleton for an engines plugin: [SamplesEnginesPlugin class](https://github.com/
 
 ## Writing front-end extensions
 
-### UI Plugins
+### Client Scripts
 
-*Documents to be published*
+Refer to this [blog post](https://www.pnfsoftware.com/blog/writing-jeb2-scripts-in-python/).
+
+Sample scripts are available on [this repository](https://github.com/pnfsoftware/jeb2-samplecode/tree/master/scripts).
 
 ## Writing clients
 
