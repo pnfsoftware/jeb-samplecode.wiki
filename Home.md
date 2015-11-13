@@ -6,6 +6,14 @@ A zip archive of the API doc can also be found in your JEB2 software package (do
 
 > WARNING: the JEB2 back-end APIs have not all been finalized yet. This code repository is for customers willing to experiment with the current early release of the API.
 
+## Writing front-end extensions
+
+### Client Scripts
+
+Refer to this [blog post](https://www.pnfsoftware.com/blog/writing-jeb2-scripts-in-python/).
+
+Sample scripts are available in [this repository](https://github.com/pnfsoftware/jeb2-samplecode/tree/master/scripts).
+
 ## Writing back-end plugins
 
 ### Parsers
@@ -31,14 +39,6 @@ Other technical documents:
 Skeleton for an engines plugin: [SamplesEnginesPlugin class](https://github.com/pnfsoftware/jeb2-samplecode/blob/master/src/com/pnf/plugintest/SampleEnginesPlugin.java)
 
 *Documents to be published*
-
-## Writing front-end extensions
-
-### Client Scripts
-
-Refer to this [blog post](https://www.pnfsoftware.com/blog/writing-jeb2-scripts-in-python/).
-
-Sample scripts are available on [this repository](https://github.com/pnfsoftware/jeb2-samplecode/tree/master/scripts).
 
 ## Writing clients
 
