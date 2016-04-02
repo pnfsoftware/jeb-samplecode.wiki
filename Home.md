@@ -52,4 +52,4 @@ Skeleton for an automation/headless client: [AutoClient class](https://github.co
 
 ## Other resources
 
-Please refer to our [website](https://www.pnfsoftware.com/resources).
+Please refer to our [website](https://www.pnfsoftware.com).
