@@ -19,14 +19,14 @@ Sample scripts are available in [this repository](https://github.com/pnfsoftware
 ### Parsers
 
 JEB2 Parser Development Tutorial:
-- Part 1: [Getting Started with Parsers](https://docs.google.com/document/d/1nQ7_KIzWhvvHhshgvPL0OqkVdr5S2Znizm3Ufxxm4w4/pub)
-- Part 2: [Creating a Simple Parser](https://docs.google.com/document/d/12rwLKfT7fFRcfV3W0SzlgxabIVLd07W0vad9y8hYpq4/pub)
-- Part 3: [Documents and Delegation](https://docs.google.com/document/d/1jCX4f0j6p7byiJRpFx_9OB-XeBFoeaiJUl-veTrmbGc/pub)
-- Part 4: [Tables and Trees](https://docs.google.com/document/d/1gz4j1AsVVVxqwtDwQ8yUs9Hj1u_aejXDGwDnOiM_Jww/pub)
-- Part 5: [Development Tips](https://docs.google.com/document/d/1QxUqDTA-xP1D88qrku9lGXg2MHmXCk33afiljVJgYo4/pub)
-- Part 6: [Releasing a Plugin](https://docs.google.com/document/d/16Xnn8NX8iHurvrWfO1nRw8gnvhuOAY51a57_jQXRGmQ/pub)
-- Part 7: [Interactivity](https://docs.google.com/document/d/1mmuefqWDksRuopB8PhP1eFUZiNVhp5weoB1WDDfT4CA/pub)
-- Part 8: [Interactivity, Part 2](https://docs.google.com/document/d/1SX2eIZV0XLcwWKY66OaQbj-q03tOdNzWXCQ3beoiBqY/pub)
+- Part 1: [Getting Started with Parsers](https://www.pnfsoftware.com/viewdoc?doc=jeb2-tutorial-plugin-1)
+- Part 2: [Creating a Simple Parser](https://www.pnfsoftware.com/viewdoc?doc=jeb2-tutorial-plugin-2)
+- Part 3: [Documents and Delegation](https://www.pnfsoftware.com/viewdoc?doc=jeb2-tutorial-plugin-3)
+- Part 4: [Tables and Trees](https://www.pnfsoftware.com/viewdoc?doc=jeb2-tutorial-plugin-4)
+- Part 5: [Development Tips](https://www.pnfsoftware.com/viewdoc?doc=jeb2-tutorial-plugin-5)
+- Part 6: [Releasing a Plugin](https://www.pnfsoftware.com/viewdoc?doc=jeb2-tutorial-plugin-6)
+- Part 7: [Interactivity](https://www.pnfsoftware.com/viewdoc?doc=jeb2-tutorial-plugin-7)
+- Part 8: [Interactivity, Part 2](https://www.pnfsoftware.com/viewdoc?doc=jeb2-tutorial-plugin-8)
 - Part 9: _Persistence (To be published)_
 
 Other technical documents:
