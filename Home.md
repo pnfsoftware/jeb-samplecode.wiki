@@ -30,9 +30,9 @@ JEB2 Parser Development Tutorial:
 - Part 9: _Persistence (To be published)_
 
 Other technical documents:
-- [JEB2 Parsers / Delegation](https://docs.google.com/document/d/1f9-gXVNhRixKUr02YzB4dttVJIqZefsms-EOVmazLjU/pub)
-- [JEB2 Parsers / MVC](https://docs.google.com/document/d/1PFCD1GgFrRgs-XqCGUyLcrGVenCPq8Ab7DPBaJodXeM/pub)
-- [JEB2 Parsers / Positions](https://docs.google.com/document/d/19WDsGf2NbJmKLYC6iE7MT5P9nUJvAOLdGhPsuMeM104/pub)
+- [JEB2 Parsers / Delegation](https://www.pnfsoftware.com/viewdoc?doc=jeb2-arch-delegation)
+- [JEB2 Parsers / MVC](https://www.pnfsoftware.com/viewdoc?doc=jeb2-arch-notifications)
+- [JEB2 Parsers / Positions](https://www.pnfsoftware.com/viewdoc?doc=jeb2-arch-positions)
 
 ### Engines Plugins
 
@@ -42,7 +42,7 @@ Skeleton for an engines plugin: [SamplesEnginesPlugin class](https://github.com/
 
 ## Writing clients
 
-Start with the [JEB2 Clients introduction guide](https://docs.google.com/document/d/1WB49DUmVlKX1qt9O3XyI3UZcXE4y_rTflbUqnAnKjWM/pub).
+Start with the [JEB2 Clients introduction guide](https://www.pnfsoftware.com/viewdoc?doc=jeb2-arch-client).
 
 Skeleton for an automation/headless client: [AutoClient class](https://github.com/pnfsoftware/jeb2-samplecode/blob/master/src/com/pnf/jebauto/AutoClient.java)
 
