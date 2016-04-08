@@ -1,3 +1,11 @@
+The developer has changed location: [JEB Developer Portal](https://www.pnfsoftware.com/jeb2/devportal)
+
+-
+-
+-
+-
+# DEPRECATED
+
 **This wiki page references all resources related to the development of JEB2 extensions (clients and plugins).**
 
 Online javadoc: [Java documentation for JEB2 Application Programming Interfaces](https://www.pnfsoftware.com/jeb2/apidoc)
